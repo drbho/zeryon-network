@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeryon_1 | Official Website</title>
+    <style>
+        /* Stili Generali */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0f0f0f; color: #ffffff; line-height: 1.6; scroll-behavior: smooth; }
+        
+        /* Navigazione */
+        nav { position: fixed; top: 0; width: 100%; background: rgba(15, 15, 15, 0.95); padding: 20px; text-align: center; z-index: 1000; border-bottom: 1px solid #333; }
+        nav a { color: #fff; text-decoration: none; margin: 0 15px; font-weight: bold; text-transform: uppercase; font-size: 0.9rem; transition: 0.3s; }
+        nav a:hover { color: #ff0000; }
+
+        /* Sezioni */
+        section { min-height: 100vh; padding: 100px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+        .container { max-width: 900px; width: 100%; }
+        
+        h1 { font-size: 3.5rem; margin-bottom: 10px; color: #ff0000; }
+        h2 { font-size: 2.5rem; margin-bottom: 20px; border-bottom: 2px solid #ff0000; display: inline-block; padding-bottom: 10px; }
+        p { font-size: 1.2rem; color: #cccccc; margin-bottom: 20px; }
+
+        /* Pagina 1: Obiettivi */
+        #obiettivi { background: linear-gradient(180deg, #0f0f0f 0%, #1a1a1a 100%); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { background: #222; padding: 25px; border-radius: 10px; border: 1px solid #333; }
+        .card h3 { color: #ff0000; margin-bottom: 10px; }
+
+        /* Pagina 2: Network */
+        #network { background: #1a1a1a; }
+        .social-link { display: inline-block; padding: 15px 30px; margin: 10px; background: #ff0000; color: #fff; border-radius: 50px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .social-link:hover { transform: scale(1.05); background: #cc0000; }
+
+        /* Pagina 3: Info & Business */
+        #info { background: #0f0f0f; }
+        .contact-box { background: #222; padding: 40px; border-radius: 15px; margin-top: 20px; border-left: 5px solid #ff0000; }
+        .email { color: #ff0000; font-size: 1.5rem; text-decoration: none; font-weight: bold; }
+
+        /* Footer */
+        footer { padding: 40px; text-align: center; border-top: 1px solid #333; color: #666; font-size: 0.8rem; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#obiettivi">Obiettivi</a>
+        <a href="#network">Network</a>
+        <a href="#info">Contatti</a>
+    </nav>
+
+    <section id="obiettivi">
+        <div class="container">
+            <h1>@Zeryon_1</h1>
+            <p>Content Creator & Digital Strategist</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>Community</h3>
+                    <p>Espandere l'ecosistema @Zeryon_1 raggiungendo nuovi traguardi di iscritti nel 2026.</p>
+                </div>
+                <div class="card">
+                    <h3>Qualità</h3>
+                    <p>Innalzare lo standard visivo e narrativo di ogni singolo video prodotto.</p>
+                </div>
+                <div class="card">
+                    <h3>Innovazione</h3>
+                    <p>Esplorare nuovi format che rompano gli schemi del content creation classico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="network">
+        <div class="container">
+            <h2>Il Mio Network</h2>
+            <p>Seguimi su tutte le piattaforme per non perdere nessun aggiornamento.</p>
+            <div>
+                <a href="#" class="social-link">YOUTUBE</a>
+                <a href="#" class="social-link">INSTAGRAM</a>
+                <a href="#" class="social-link">TIKTOK</a>
+                <a href="#" class="social-link">DISCORD</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="info">
+        <div class="container">
+            <h2>Info & Business</h2>
+            <div class="contact-box">
+                <p>Per proposte commerciali, collaborazioni o eventi, scrivi a:</p>
+                <a href="mailto:zeryon.official@gmail.com" class="email">zeryon.official@gmail.com</a>
+                <p style="margin-top: 20px; font-size: 0.9rem;">
+                    Località: Italia | Settore: Entertainment & Digital Media
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 @Zeryon_1. Tutti i diritti riservati.
+    </footer>
+
+</body>
+</html>
